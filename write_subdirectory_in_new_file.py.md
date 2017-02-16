@@ -1,5 +1,6 @@
 这段代码的目的是**遍历文件**，然后把遍历出的子目录的名字写入新的文件中。
 目录结构如下：
+
 ![目录结构](http://a3.qpic.cn/psb?/V10wBJxx3vorHI/CgU47hMXV0JfILUubTONmfVbd91kvP3eUFVwA*kf1Tw!/b/dLIAAAAAAAAA&ek=1&kp=1&pt=0&bo=VQSAAgAAAAADJ9E!&tm=1487260800&sce=60-1-1&rf=viewer_4)
 
 ```python
